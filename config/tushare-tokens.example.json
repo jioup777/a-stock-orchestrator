@@ -1,0 +1,7 @@
+# tushare-tokens.json 配置模板
+# 复制此文件为 tushare-tokens.json 并填入你的 token
+{
+  "primary": "你的tushare token（主力，≥120积分）",
+  "news": "资讯专用token（可选）",
+  "backup": "备用token（可选）"
+}
